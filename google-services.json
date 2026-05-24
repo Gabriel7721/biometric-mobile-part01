@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68545027438",
+    "project_id": "biometric-mobile",
+    "storage_bucket": "biometric-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68545027438:android:58a20ab9eaa148a31f357f",
+        "android_client_info": {
+          "package_name": "com.gabrielbui.biometricmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD46-G-g4OcH3D-YayKruPiNKdizcOXjhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Biometric Mobile",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/biometric4.png",
+    "scheme": "biometricmobile",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gabrielbui.biometricmobile"
+    },
+    "android": {
+      "package": "com.gabrielbui.biometricmobile",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A",
+        "foregroundImage": "./assets/images/biometric4.png",
+        "backgroundImage": "./assets/images/biometric4.png",
+        "monochromeImage": "./assets/images/biometric4.png"
+      },
+      "permissions": ["POST_NOTIFICATIONS", "USE_BIOMETRIC", "USE_FINGERPRINT"],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/biometric4.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "sounds": ["./assets/sounds/notification_alert.wav"],
+          "defaultChannel": "notification-alert-v1",
+          "icon": "./assets/images/biometric4.png",
+          "color": "#0F172A"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/biometric4.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3275bc8a-fc5d-4959-b569-0ede8d13f922"
+      }
+    },
+    "owner": "gabrielbui"
+  }
+}
